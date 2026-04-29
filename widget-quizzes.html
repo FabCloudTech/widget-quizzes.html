@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice Quizzes</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #191919; font-family: 'JetBrains Mono', monospace; width: 100%; overflow: hidden; }
+  body { padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .bar { background: #FFE234; border-radius: 10px; padding: 9px 16px; display: flex; justify-content: space-between; align-items: center; }
+  .bar-title { font-size: 10px; font-weight: 800; color: #7A6000; letter-spacing: 0.08em; }
+  .bar-badge { font-size: 8px; font-weight: 800; background: rgba(0,0,0,0.12); color: #7A6000; padding: 2px 9px; border-radius: 20px; letter-spacing: 0.08em; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .res-card { background: #1e1e1e; border: 1px solid #2a2a2a; border-radius: 10px; padding: 10px 13px; display: flex; align-items: center; gap: 10px; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+  .res-card:hover { background: #242424; border-color: #3a3010; }
+  .res-icon { font-size: 16px; flex-shrink: 0; width: 24px; text-align: center; }
+  .res-info { flex: 1; min-width: 0; }
+  .res-name { font-size: 11px; font-weight: 800; color: #fff; margin-bottom: 2px; }
+  .res-desc { font-size: 9px; color: #555; font-weight: 600; line-height: 1.4; }
+  .res-tag { font-size: 8px; font-weight: 800; padding: 2px 8px; border-radius: 20px; flex-shrink: 0; letter-spacing: 0.06em; white-space: nowrap; }
+  .tag-free { background: rgba(102,255,212,0.1); color: #66FFD4; border: 1px solid rgba(102,255,212,0.2); }
+  .tag-paid { background: rgba(255,183,71,0.1); color: #FFB347; border: 1px solid rgba(255,183,71,0.2); }
+  .tag-quiz { background: rgba(255,226,52,0.1); color: #FFE234; border: 1px solid rgba(255,226,52,0.2); }
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div class="bar-title">📝 Practice Quizzes</div>
+    <div class="bar-badge">test your knowledge</div>
+  </div>
+
+  <div class="grid">
+    <a class="res-card" href="https://www.examcompass.com/comptia/security-plus-certification/free-security-plus-practice-tests" target="_blank">
+      <div class="res-icon">✅</div>
+      <div class="res-info"><div class="res-name">ExamCompass</div><div class="res-desc">Free SY0-701 quizzes by domain · no sign-in</div></div>
+      <div class="res-tag tag-quiz">FREE</div>
+    </a>
+    <a class="res-card" href="https://quizlet.com/search?query=security%2B+sy0-701&type=sets" target="_blank">
+      <div class="res-icon">🃏</div>
+      <div class="res-info"><div class="res-name">Quizlet</div><div class="res-desc">Community SY0-701 flashcard sets</div></div>
+      <div class="res-tag tag-free">FREE</div>
+    </a>
+    <a class="res-card" href="https://www.comptia.org/training/certmaster-practice/security" target="_blank">
+      <div class="res-icon">🎯</div>
+      <div class="res-info"><div class="res-name">CertMaster Practice</div><div class="res-desc">Official adaptive Q&A · finds weak zones</div></div>
+      <div class="res-tag tag-paid">OFFICIAL</div>
+    </a>
+    <a class="res-card" href="https://www.udemy.com/course/comptia-security-practice-exams/" target="_blank">
+      <div class="res-icon">💪</div>
+      <div class="res-info"><div class="res-name">Jason Dion Exams</div><div class="res-desc">700+ practice questions · highly rated</div></div>
+      <div class="res-tag tag-paid">UDEMY</div>
+    </a>
+  </div>
+</body>
+</html>
